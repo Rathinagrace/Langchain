@@ -1,0 +1,18 @@
+# Secrets & environment files
+.env
+.env.*
+*.json
+
+# Virtual environment & Python/Jupyter clutter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model weights / caches
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
