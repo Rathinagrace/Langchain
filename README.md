@@ -27,7 +27,7 @@ Hands-on Python notebooks and interactive applications exploring modern LangChai
 
 ---
 
-## What We Practiced (`langchain.ipynb`)
+## What I Practiced (`langchain.ipynb`)
 
 1. **Environment & Credential Management**
    * Loaded API keys securely from a local `.env` file using `python-dotenv` (`load_dotenv()`).
